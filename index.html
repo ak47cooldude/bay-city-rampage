@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Bay City Rampage is a free blocky open-world crime game that plays in your browser. Play as Tony Yellow Reyes: steal cars and motorcycles, take missions, escape the police and climb the city.">
+<meta property="og:title" content="Bay City Rampage"><meta property="og:description" content="A free blocky open-world crime game that plays in your browser."><meta property="og:type" content="website">
+<meta name="theme-color" content="#0b1226">
+<style>html{background:#0b1226}body{margin:0}</style>
+<title>Bay City Rampage</title>
+<meta name="claude:search" content="Landing page for Bay City Rampage, a blocky open-world 3D crime game that plays in a phone or computer browser. Shows the hero Tony 'Yellow' Reyes against a sunset city, the game's features, controls and a Play button. Similar to a GTA-style game site.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap">
+<style>
+/* Concept: a sunset poster. One big skyline scene opens the page, then a plain, dense feature list below it. Single dark look by choice. */
+:root{
+  --night:#0b1226; --dusk:#16204a; --panel:#111a36; --line:#2a3766;
+  --sun:#ffd23f; --hot:#ff4d5e; --sea:#2ec4b6; --text:#eef1fb; --mute:#a7b0d0;
+  --display:'Anton','Impact','Arial Narrow',sans-serif; --body:'Space Grotesk',system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--text);font:400 16px/1.6 var(--body)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+/* hero */
+.hero{margin-top:calc(-1 * env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 28px);background:linear-gradient(#0b1226 0,#16204a 45%,#7a2f5a 78%,#ff7a45 100%);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:center}
+.eyebrow{font:700 12px/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--sun)}
+h1{margin:14px 0 0;font:400 clamp(58px,13vw,132px)/.86 var(--display);text-transform:uppercase;letter-spacing:.01em;color:var(--sun);text-shadow:4px 4px 0 #000}
+h1 span{display:block;color:var(--hot)}
+.lede{margin:22px 0 0;max-width:30em;font-size:clamp(16px,2.2vw,19px);color:var(--text)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:26px}
+.play{display:inline-block;font:700 20px/1 var(--body);letter-spacing:.14em;text-decoration:none;padding:18px 44px;border-radius:40px;background:var(--sun);color:#1b1b1b;box-shadow:0 5px 0 #b8860b,0 10px 24px #0007;transition:transform .12s}
+.play:hover{transform:translateY(-2px)}.play:active{transform:translateY(3px);box-shadow:0 2px 0 #b8860b}
+.note{font-size:13px;color:var(--mute)}
+.scene{display:block;width:100%;height:auto;margin-bottom:-2px}
+
+/* sections */
+section{padding-block:64px}
+h2{margin:0 0 8px;font:400 clamp(34px,6vw,54px)/1 var(--display);text-transform:uppercase;letter-spacing:.02em}
+h2 em{font-style:normal;color:var(--sun)}
+.sub{margin:0 0 34px;color:var(--mute);max-width:36em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 18px 20px}
+.card h3{margin:0 0 6px;font:700 17px/1.25 var(--body)}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.tag{display:inline-block;margin-bottom:12px;font:700 11px/1 var(--body);letter-spacing:.16em;text-transform:uppercase;padding:5px 8px;border-radius:4px;background:#ffd23f22;color:var(--sun)}
+.tag.r{background:#ff4d5e22;color:#ff8591}.tag.s{background:#2ec4b622;color:#6fe3d6}
+.band{background:var(--dusk);border-block:1px solid var(--line)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+.keys{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.keys li{display:flex;gap:12px;align-items:baseline;min-width:0}
+kbd{flex:none;min-width:52px;text-align:center;font:700 12px/1 var(--body);padding:7px 9px;border-radius:6px;background:#000a;border:1px solid var(--line);border-bottom-width:3px}
+.keys span{min-width:0;color:var(--text)}
+h4{margin:0 0 14px;font:700 13px/1 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--sun)}
+.final{text-align:center;padding-block:76px;background:linear-gradient(#0b1226,#2a1740)}
+.final h2{font-size:clamp(40px,8vw,76px)}
+.final .cta{justify-content:center}
+footer{padding:22px 0 calc(22px + env(safe-area-inset-bottom,0px));text-align:center;font-size:13px;color:var(--mute);border-top:1px solid var(--line)}
+
+@media (max-width:760px){
+  .hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero .scene-box{order:2}
+  section{padding-block:48px}
+}
+@media (prefers-reduced-motion:reduce){.play{transition:none}.wave{animation:none!important}}
+.wave{transform-origin:674px 214px;animation:wave 1.1s ease-in-out infinite alternate}
+@keyframes wave{from{transform:rotate(-14deg)}to{transform:rotate(12deg)}}
+</style>
+</head>
+<body>
+
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">Tony "Yellow" Reyes in</div>
+      <h1>Bay City<span>Rampage</span></h1>
+      <p class="lede">A blocky open-world crime game that runs in your browser. Steal cars and motorcycles, take jobs from strangers, outrun the police and climb the city, all as a guy who only ever wears yellow.</p>
+      <div class="cta">
+        <a class="play" id="play1" href="game.html">PLAY</a>
+        <span class="note">Free. Phone or computer. Needs an internet connection.</span>
+      </div>
+    </div>
+    <div class="scene-box">
+      <svg class="scene" id="scene" viewBox="0 0 800 440" role="img" aria-label="Blocky city skyline at sunset with Tony in his yellow shirt waving in the foreground">
+        <defs>
+          <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16204a"/><stop offset=".6" stop-color="#8a3560"/><stop offset="1" stop-color="#ff8a4a"/></linearGradient>
+        </defs>
+        <rect width="800" height="440" fill="url(#sky)"/>
+        <circle cx="560" cy="268" r="74" fill="#ffd23f"/>
+        <g id="far"></g><g id="near"></g>
+        <rect y="372" width="800" height="68" fill="#1a1d29"/>
+        <rect y="372" width="800" height="6" fill="#2b2f40"/>
+        <g fill="#ffd23f"><rect x="40" y="408" width="70" height="6"/><rect x="170" y="408" width="70" height="6"/><rect x="300" y="408" width="70" height="6"/><rect x="430" y="408" width="70" height="6"/><rect x="560" y="408" width="70" height="6"/><rect x="690" y="408" width="70" height="6"/></g>
+        <!-- Tony -->
+        <g id="tony">
+          <rect x="560" y="392" width="40" height="12" fill="#101010" transform="translate(0,0)"/>
+          <rect x="612" y="392" width="40" height="12" fill="#101010"/>
+          <rect x="566" y="320" width="30" height="76" fill="#1d3557"/>
+          <rect x="616" y="320" width="30" height="76" fill="#1d3557"/>
+          <rect x="556" y="226" width="100" height="100" fill="#ffc933"/>
+          <rect x="556" y="226" width="100" height="14" fill="#e6b020"/>
+          <rect x="526" y="232" width="30" height="86" fill="#ffc933"/>
+          <rect x="526" y="312" width="30" height="22" fill="#c98a5a"/>
+          <g class="wave"><rect x="656" y="172" width="30" height="62" fill="#ffc933" transform="translate(0,0)"/><rect x="656" y="150" width="30" height="26" fill="#c98a5a"/></g>
+          <rect x="570" y="156" width="72" height="72" fill="#c98a5a"/>
+          <rect x="566" y="146" width="80" height="24" fill="#151515"/>
+          <rect x="588" y="186" width="10" height="10" fill="#151515"/><rect x="614" y="186" width="10" height="10" fill="#151515"/>
+          <rect x="592" y="208" width="28" height="5" fill="#7a3b2a"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<section class="wrap" id="features">
+  <h2>What you can <em>do</em></h2>
+  <p class="sub">Two islands, a long bridge, and a city that looks different every time you load it.</p>
+  <div class="grid">
+    <div class="card"><span class="tag">Jobs</span><h3>Missions and side quests</h3><p>Three story missions, including a sniper job on a billionaire, plus side quests from strangers placed around town. Each pays out in pesos.</p></div>
+    <div class="card"><span class="tag r">Chaos</span><h3>Weapons and fights</h3><p>Fists you can charge up, a bat with a real wind-up swing, guns from the shop and weapons dropped by NPCs who pull one on you first.</p></div>
+    <div class="card"><span class="tag r">Law</span><h3>Wanted stars and busts</h3><p>Police come out of their station. Get busted and walk out slowly. Get wasted and wake up outside the hospital.</p></div>
+    <div class="card"><span class="tag s">City</span><h3>A random city every time</h3><p>Streets are shuffled on each load, so you get T-junctions, dead ends, plazas, towers, rows of shops and a parking lot where people really leave and arrive.</p></div>
+    <div class="card"><span class="tag s">Wheels</span><h3>Cars and motorcycles</h3><p>Traffic lights, turning traffic and riders you can knock off their bikes. Ride faster and tighter on two wheels.</p></div>
+    <div class="card"><span class="tag">Physics</span><h3>Ragdoll comedy</h3><p>Bodies bounce off cars and the ground. Pedestrians who see you coming at speed jump out of the way.</p></div>
+    <div class="card"><span class="tag s">World</span><h3>Beach, hills, bridge</h3><p>Swim in the sea, walk the beach, cross the bridge to Harbor Town. Day and night cycle with rain and thunderstorms.</p></div>
+    <div class="card"><span class="tag">Parkour</span><h3>Jump and climb</h3><p>Jump at a car or low building, grab the edge, then haul yourself up. Walk around on the roof.</p></div>
+    <div class="card"><span class="tag r">Secret</span><h3>Something sticky</h3><p>Every so often a pair of suction cups turns up on the street. Take them and see what happens when you run at a building.</p></div>
+  </div>
+</section>
+
+<section class="band" id="controls">
+  <div class="wrap">
+    <h2>How to <em>play</em></h2>
+    <p class="sub">Phone first, keyboard supported.</p>
+    <div class="two">
+      <div>
+        <h4>Phone</h4>
+        <ul class="keys">
+          <li><kbd>STICK</kbd><span>Left stick to move or drive</span></li>
+          <li><kbd>DRAG</kbd><span>Drag the right side of the screen to look around</span></li>
+          <li><kbd>PUNCH</kbd><span>Hold to charge. Head knocks out, torso makes them flee, legs make them fall</span></li>
+          <li><kbd>CAR</kbd><span>Get in or out of a vehicle, or hijack it</span></li>
+          <li><kbd>JUMP</kbd><span>Jump, grab edges, press again to climb</span></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Computer</h4>
+        <ul class="keys">
+          <li><kbd>WASD</kbd><span>Move or drive</span></li>
+          <li><kbd>Shift</kbd><span>Run</span></li>
+          <li><kbd>Space</kbd><span>Jump</span></li>
+          <li><kbd>E</kbd><span>Car, let go of a wall, talk</span></li>
+          <li><kbd>Q F R</kbd><span>Swap weapon, aim, reload</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Ready to cause <em>chaos</em>?</h2>
+    <div class="cta"><a class="play" id="play2" href="game.html">PLAY NOW</a></div>
+  </div>
+</section>
+<footer>Bay City Rampage. Made by Jerry, built with Claude.</footer>
+
+<script>
+(function(){
+  // deterministic skyline so the picture is the same on every visit
+  var seed=7;function rnd(){seed=(seed*16807)%2147483647;return seed/2147483647}
+  function towers(id,count,minH,maxH,fill,lit,y0,wMin,wMax){
+    var g=document.getElementById(id),x=-10,s='';
+    for(var i=0;i<count&&x<810;i++){
+      var w=wMin+Math.floor(rnd()*(wMax-wMin)),h=minH+Math.floor(rnd()*(maxH-minH));
+      s+='<rect x="'+x+'" y="'+(y0-h)+'" width="'+w+'" height="'+h+'" fill="'+fill+'"/>';
+      if(lit){for(var yy=y0-h+12;yy<y0-14;yy+=18){for(var xx=x+8;xx<x+w-10;xx+=14){if(rnd()<.45)s+='<rect x="'+xx+'" y="'+yy+'" width="6" height="8" fill="'+(rnd()<.5?'#ffd23f':'#ffb36b')+'" opacity=".85"/>'}}}
+      x+=w+(rnd()<.3?6:0);
+    }
+    g.innerHTML=s;
+  }
+  towers('far',14,90,210,'#3a2150',false,372,40,70);
+  towers('near',10,70,200,'#1b1636',true,372,54,86);
+})();
+</script>
+
+</body>
+</html>
